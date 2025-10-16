@@ -1,0 +1,30 @@
+# .gitignore for Home Lab Automations
+# Purpose: Prevent accidental commits of common secrets, keys and local configs.
+
+# Env files
+.env
+.env.*
+*.env
+
+# Keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+
+# Generic secrets/credentials
+credentials
+credentials.*
+secrets.*
+*.secret
+
+# Logs and editor files
+*.log
+.vscode/
+node_modules/
+.DS_Store
+
+# WSL user config can contain machine-specific settings; ignore by default
+.wslconfig

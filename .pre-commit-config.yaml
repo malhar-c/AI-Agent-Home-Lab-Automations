@@ -1,0 +1,11 @@
+repos:
+  - repo: local
+    hooks:
+      - id: detect-secrets
+        name: Detect secrets
+        description: Scan for secrets in files before committing
+        entry: detect-secrets-hook
+        args: [--baseline, .secrets.baseline]
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
